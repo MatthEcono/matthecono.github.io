@@ -6,17 +6,17 @@ permalink: /cv/
 
 ## 👤 About Me
 
-Economist with experience in **Health Economics**, **Spatial Econometrics**,  
-**Regional Economics**, **Labor**, and **Education**.  
-PhD in Economics from **UFPE (PIMES)**, with a doctoral exchange at the **University of York**.
+Economist working in **Health Economics** and **Public Policy Evaluation**, with research on **climate shocks and arboviruses**.  
+PhD in Economics from **UFPE (PIMES)**, with a visiting research period at the **University of York**.  
+CNPq Junior Postdoctoral (PDJ) fellow at **INCT IATS-CARE**.
 
 ---
 
 ## 🎓 Academic Background
 
 ### **PhD in Economics – UFPE (2022–2026)**  
-*Sandwich period at the University of York*  
-**Thesis:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika* (Climate shocks and sanitation services in the incidence of dengue, chikungunya and Zika)  
+*Visiting research period (sandwich PhD, CAPES/PDSE) at the University of York, Department of Health Sciences, September 2025 – February 2026*  
+**Thesis:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika: evidências em escala regional e intraurbana no Nordeste do Brasil* (Climate shocks and sanitation services in the incidence of dengue, chikungunya and Zika: evidence at regional and intra-urban scale in Northeast Brazil)  
 **Supervisors:** Tatiane Almeida de Menezes; Helen Elsey (York)  
 **Defended:** September 2026
 
@@ -30,13 +30,35 @@ Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Sé
 
 ---
 
-## 🎓 Graduate Teaching (Master’s/PhD – PIMES/UFPE)
+## 💼 Fellowships and Research Positions
 
-### **Teaching Assistant – Econometrics I (2024)**  
+### **Junior Postdoctoral Fellow (PDJ) – CNPq, INCT IATS-CARE (October 2026 – present)**  
+Project: impact of climate change on the costs of poverty-related diseases for health systems and households.
+
+### **Technological and Industrial Development Fellow (DTI-B) – CNPq, INCT IATS-CARE (May – August 2026)**  
+Construction of a national municipal-monthly panel on climate, arboviruses and public spending.
+
+### **Visiting Researcher – University of York, Department of Health Sciences (September 2025 – February 2026)**  
+Sandwich PhD (CAPES/PDSE). Supervisor: Helen Elsey. Member of the CHORUS consortium.
+
+### **Research Assistant – GAPPE/UFPE and Ministry of Social Development (2024–2025)**  
+Endline of the randomized controlled trial of the Fomento Rural and Cisternas Segunda Água programs.
+
+### **Doctoral Fellow – CAPES (2022–2026)** · **Master's Fellow – CAPES (2018–2020)** · **PET Economics Fellow – UFCG (2015–2017)**
+
+---
+
+## 🎓 Graduate Teaching
+
+### **Teaching Assistant – Statistical and Econometric Methods (PPGGES/UFPE, August – December 2026)**  
+Supervisor: Giuseppe Trevisan  
+Graduate Program in Health Management and Economics
+
+### **Teaching Assistant – Econometrics I (PIMES/UFPE, 2024)**  
 Supervisor: Henrique V. P. Fonseca  
 Graduate-level quantitative methods course (Master’s/PhD program)
 
-### **Teaching Assistant – Econometrics I (2023)**  
+### **Teaching Assistant – Econometrics I (PIMES/UFPE, 2023)**  
 Supervisor: Henrique V. P. Fonseca  
 Graduate-level quantitative methods course (Master’s/PhD program)
 
@@ -61,36 +83,34 @@ Supervisor: Janaina Alves
 
 ## 📚 Complementary Training
 
-- **Impact Evaluation of Social Programs** – ENAP  
-- **Ex Ante Policy Analysis** – ENAP  
-- **Statistics Course** – ENAP  
-- **International Relations Foundations** – FGV  
-- **Financial Mathematics** – CIEE  
+- **Public Health Policies** – ENAP (10h, 2026)  
+- **Introductory Course on Economic Evaluation and Budget Impact Analysis** – Hospital Alemão Oswaldo Cruz / PROADI-SUS (20h, 2026)  
+- **Cost Accounting in Public Health** – AVASUS / Ministry of Health (30h, 2026)  
+- **Information System on Public Health Budgets (SIOPS)** – AVASUS / Ministry of Health (60h, 2026)  
+- **Impact Evaluation of Social Programs and Policies** – ENAP (36h, 2021)  
+- **Ex Ante Policy Analysis** – ENAP (40h, 2020)  
+- **Statistics** – ENAP (20h, 2020)  
+- **International Relations Foundations** – FGV (30h, 2017)  
+- **Financial Mathematics** – CIEE (20h, 2014)  
 
 ---
 
 ## 🔍 Research Areas
 
 - Health Economics  
+- Public Policy Evaluation  
+- Climate and Infectious Diseases  
 - Spatial Econometrics  
-- Infectious Disease Modeling  
-- Climate & Environment  
-- Regional Economics  
+- Regional and Labor Economics  
 
 ---
 
 ## 🔗 External Links
 
-- **Lattes CV:** https://lattes.cnpq.br/4766159462000923  
+- **Lattes CV:** [lattes.cnpq.br/4766159462000923](http://lattes.cnpq.br/4766159462000923)  
 - **Email:** mattheusr36@gmail.com  
-- **ORCID:** https://orcid.org/0000-0001-8382-8791
-- 
-## 📄 Download CV (PDF)
-You can download my full CV here:
-
-👉 **[Download CV – PDF](https://matthecono.github.io/assets/files/CV_Mattheus_Rodrigues.pdf)**
-
+- **ORCID:** [0000-0001-8382-8791](https://orcid.org/0000-0001-8382-8791)
 
 ---
 
-*Last updated: December 2025*
+*Last updated: December 2026*

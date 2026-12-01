@@ -52,37 +52,52 @@ permalink: /research/
 
 # 🎤 Conference Papers (Full Papers in Proceedings)
 
-1. **SILVA, M. R.; ALVES, J. S.; ANDRE, D. M.; SOUZA, D. M.; FERREIRA, R. C. S.**  
+1. **SILVA, M. R.; MENEZES, T. A.; MARTELLI, C.; SIQUEIRA FILHA, N. T.**  
+   *Mais que a soma das partes: choques compostos de calor e seca e a transmissão de arboviroses no Nordeste do Brasil.*  
+   **54º Encontro Nacional de Economia (ANPEC)**, Foz do Iguaçu, 15–18 December 2026. Accepted.
+
+2. **SILVA, M. R.; ALVES, J. S.; ANDRE, D. M.; SOUZA, D. M.; FERREIRA, R. C. S.**  
    *Síndrome congênita do Zika vírus: uma análise espacial dos determinantes da epidemia de 2015–2016 nos municípios brasileiros.*  
    **Anais da ANPEC**, 51º Encontro Nacional de Economia, Rio de Janeiro, 2023.
 
-2. **FERREIRA, R. C. S.; JUSTO, W. R.; ALVES, P. J. H. F.; SILVA, M. R.; SOUZA, D. M.**  
+3. **FERREIRA, R. C. S.; JUSTO, W. R.; ALVES, P. J. H. F.; SILVA, M. R.; SOUZA, D. M.**  
    *Impacto do bônus educacional na proficiência em português e matemática nas escolas de Pernambuco.*  
    **Anais da ANPEC**, 51º Encontro Nacional de Economia, Rio de Janeiro, 2023.
 
-3. **SILVA, M. R.; ALVES, D. F.; ALVES, J. S.**  
+4. **SILVA, M. R.; ALVES, D. F.; ALVES, J. S.**  
    *Análise da inserção internacional da região Nordeste nos anos de 2007–2017.*  
    **XIII SOBER Nordeste**, 2018.
 
-4. **ALVES, K. L. A.; OLIVEIRA, A. J.; SILVA, M. R.; SILVA, S. S. A.**  
+5. **ALVES, K. L. A.; OLIVEIRA, A. J.; SILVA, M. R.; SILVA, S. S. A.**  
    *Importância da adoção das tecnologias de irrigação no polo Petrolina/Juazeiro.*  
    **XVI Semana de Economia da URCA**, 2017.
 
-5. **ALVES, K. L. A.; SILVA, S. S. A.; SILVA, M. R.**  
+6. **ALVES, K. L. A.; SILVA, S. S. A.; SILVA, M. R.**  
    *Inserção comercial da Paraíba: participação na relação comercial Brasil–Resto do Mundo, 2000–2015.*  
    **XII SOBER Nordeste**, Itabaiana–SE, 2017.
 
-6. **MIRANDA, E. A. A.; SILVA, M. R.; ALVES, K. L. A.; LOPES, R. A.**  
+7. **MIRANDA, E. A. A.; SILVA, M. R.; ALVES, K. L. A.; LOPES, R. A.**  
    *Insumos energéticos: competitividade do setor.*  
    **54º SOBER**, Maceió–AL, 2016.
 
-7. **SILVA, M. R.; ALVES, K. L. A.; SILVA, S. S. A.**  
+8. **SILVA, M. R.; ALVES, K. L. A.; SILVA, S. S. A.**  
    *Setor agrícola brasileiro: competitividade dos principais produtos.*  
    **XI Congresso Regional da SOBER Nordeste**, Mossoró–RN, 2016.
 
-8. **SILVA, M. R.; ALVES, K. L. A.; SILVA, S. S. A.; OLIVEIRA, A. J.**  
+9. **SILVA, M. R.; ALVES, K. L. A.; SILVA, S. S. A.; OLIVEIRA, A. J.**  
    *A importância do complexo agroindustrial de Petrolina/Juazeiro para o desenvolvimento regional.*  
    **XI Congresso Regional da SOBER Nordeste**, Mossoró–RN, 2016.
+
+
+---
+
+# 🛠️ Work in Progress
+
+1. *The Whole Is Greater Than the Sum: Compound Heat–Drought Shocks and Arboviral Transmission in Northeast Brazil.*
+
+2. *Do Sanitation Interventions Triggered by Citizen Requests Reduce Chikungunya Transmission? Evidence from Recife.*
+
+3. *Municipal monthly panel of climate, arboviruses, and public costs in Brazil, 2015–2025* (with H. Veras, M. C. Braga and N. T. de Siqueira Filha). Data descriptor in preparation.
 
 
 ---

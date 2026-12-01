@@ -8,21 +8,26 @@ permalink: /projects/
 
 ## INCT IATS-CARE — Institute for Assessment and Translation in Health
 **CNPq · INCT (2026–present)**  
-National Institute of Science and Technology on assessment and knowledge translation for  chronic and neglected diseases. 
+National Institute of Science and Technology on assessment and knowledge translation for chronic and neglected diseases.  
+Subproject: impact of climate change on the costs of poverty-related diseases for health systems and households.  
+Role: CNPq Junior Postdoctoral fellow (PDJ, October 2026–present); previously DTI-B fellow (May–August 2026).
 
 ---
 
 ## CHORUS — Community-led Responsive and Effective Urban Health Systems
-**FCDO/DFID (2025–2026)**  
-International consortium on equitable urban health systems across four countries  
-(Bangladesh, Ghana, Nepal, Nigeria).
+**Foreign, Commonwealth and Development Office, UK (programme 2020–2026)**  
+Research programme consortium led by the University of Leeds, with the University of York and partners in  
+Bangladesh, Ghana, Nepal and Nigeria, on equitable urban health systems.  
+Role: member from October 2025 to February 2026, during the visiting research period at the University of York.  
+Co-author of an article in *Health Policy and Planning* (2026).
 
 ---
 
-## Multilateral Cost of Living Index 
-**CNPQ (2023–present)**  
-Development of a multilateral price index to measure regional inequalities in  
-cost-of-living, poverty, and real income dynamics across Brazil (Universal Grant).
+## Multilateral Cost of Living Index: construction and application to the measurement of income inequality and poverty in Brazil
+**CNPq · Universal Grant, Consolidated Group (2023–present)**  
+Coordinator: Tatiane Almeida de Menezes (UFPE)  
+Construction of price indices that measure cost-of-living differentials across Brazilian households, by income bracket,  
+over time and across regions, applied to the recent evolution of personal and regional disparities in income, welfare and poverty.
 
 ---
 
@@ -36,8 +41,8 @@ estimating impacts on absenteeism, job exit, and vulnerability.
 
 # Research Assistance
 
-### RCT Impact Evaluation – Fomento Rural  
-**GAPPE–UFPE & Ministry of Social Development (2025)**  
+### RCT Impact Evaluation – Fomento Rural and Cisternas Segunda Água  
+**GAPPE–UFPE & Ministry of Social Development (2024–2025)**  
 
 Supervisors:  
 - Marco Gonzalez-Navarro (UC Berkeley)  
@@ -45,8 +50,8 @@ Supervisors:
 - Breno Sampaio (UFPE)  
 - Dimitri Szerman (Amazon)  
 
-Role: research assistant in randomized controlled trial involving rural livelihoods,   
-targeting mechanisms, and economic vulnerability.
+Role: research assistant in the endline phase of a randomized controlled trial evaluating two programs of the  
+Ministry of Social Development, on rural livelihoods, targeting mechanisms, and economic vulnerability.
 
 ---
 
@@ -62,9 +67,5 @@ Responsibilities included manuscript editing, evaluation and content curation.
 
 # Peer Review Activity
 
-### Reviewer — *Nature Communications*  
-- **1 invited review**  
-- ISSN: 2041-1723  
-- Review completed in **2025**  
-- Role: *Scientific Reviewer*  
-- Publisher: *Nature Publishing Group*
+### Co-reviewer — *Nature Communications* (2025)  
+One review completed in collaboration with Noemia Teixeira de Siqueira Filha (University of York), the invited reviewer.

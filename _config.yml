@@ -6,7 +6,7 @@ site_theme: "default"
 title: "Mattheus Rodrigues da Silva"
 title_separator: "-"
 name: &name "Mattheus Rodrigues da Silva"
-description: &description "PhD in Economics | Health Economics | Spatial Econometrics"
+description: &description "PhD in Economics | Health Economics | Public Policy Evaluation | Climate and Infectious Diseases"
 url: "https://matthecono.github.io"
 baseurl: ""
 repository: "Matthecono/matthecono.github.io"
@@ -17,15 +17,15 @@ repository: "Matthecono/matthecono.github.io"
 author:
   avatar           : "profile.png"
   name             : "Mattheus Rodrigues da Silva"
-  bio              : "PhD in Economics (UFPE) and CNPq Junior Postdoctoral (PDJ) fellow. Research in Health Economics, Spatial Econometrics, Climate and Infectious Diseases."
+  bio              : "PhD in Economics (UFPE) and CNPq Junior Postdoctoral (PDJ) fellow. Research in Health Economics, Public Policy Evaluation, Climate and Infectious Diseases."
   location         : "Recife, Brazil"
-  employer         : "Federal University of Pernambuco (UFPE)"
+  employer         : "INCT IATS-CARE (CNPq)"
   email            : "mattheusr36@gmail.com"
 
   # Academic websites
   googlescholar    : "https://scholar.google.com/citations?user=n3D1gcMAAAAJ&hl=pt-BR"
   orcid            : "https://orcid.org/0000-0001-8382-8791"
-  lattes           : "http://lattes.cnpq.br/6020837927478389"
+  lattes           : "http://lattes.cnpq.br/4766159462000923"
   linkedin         : "mattheusr"
 
   # Repositories
