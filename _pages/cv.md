@@ -27,7 +27,8 @@ Co-supervisor: Diego de Maria André
 Keywords: AEDE, Spatial Tobit, Microcephaly
 
 ### **BA in Economics – UFCG (2012–2017)**  
-Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Século XXI*
+Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Século XXI*  
+Supervisor: Ricardo Schmidt Filho
 
 ---
 
