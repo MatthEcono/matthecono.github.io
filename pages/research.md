@@ -91,34 +91,6 @@ permalink: /research/
 
 ---
 
-# 📄 Abstracts in Conference Proceedings
-
-1. **SILVA, M. R.; MIRANDA, E. A. A.**  
-   *Insumos energéticos: uma análise da competitividade do setor 1997–2016.*  
-   **XIV Congresso de Iniciação Científica da UFCG**, Campina Grande, 2017. Anais, v. II.
-
-2. **ALVES, K. L. A.; SILVA, M. R.; LOPES, R. A.**  
-   *O abastecimento de água em Campina: a emergência de soluções.* (Extended abstract)  
-   **3º Encontro Interdisciplinar da Paraíba: Conexão das Ciências e Sustentabilidade**, Sousa–PB, 2016.
-
-
----
-
-# 📰 Articles in *Conjuntura: uma leitura alternativa*
-
-1. **SILVA, M. R.** *As medidas prioritárias do governo Temer: quem vai pagar o pato?* p. 122–124, 2017.  
-2. **SILVA, M. R.** *Será essa a hora de mexer no colchão?* p. 15–16, 2017.  
-3. **SILVA, M. R.** *Um breve histórico da União Europeia e as perspectivas pós-Brexit.* p. 86–88, 2017.  
-4. **SILVA, M. R.; ALVES, K. L. A.** *A crise hídrica brasileira.* p. 149–153, 2016.  
-5. **SILVA, M. R.** *PL 4330/04: uma ameaça para a classe trabalhadora.* v. 6, p. 9–10, 2016.  
-6. **SILVA, M. R.** *Transpacífico: o acordo do século XXI?* v. 6, p. 96–98, 2016.  
-7. **SILVA, M. R.; ALVES, K. L. A.** *A escassez de água no Brasil: estamos em uma crise hídrica?* p. 93–95, 2016.  
-8. **SILVA, M. R.** *A reação da balança comercial brasileira.* p. 30–31, 2016.  
-9. **SILVA, M. R.; NASCIMENTO, J. C.** *Boletim de Conjuntura Econômica: Setor Externo.* p. 115–130, 2014.
-
-
----
-
 # 🛠️ Work in Progress
 
 1. *The Whole Is Greater Than the Sum: Compound Heat–Drought Shocks and Arboviral Transmission in Northeast Brazil.*
@@ -149,13 +121,6 @@ permalink: /research/
 4. **SILVA, M. R.**  
    *Setor agrícola brasileiro: uma análise da competitividade dos principais produtos.*  
    **XI Congresso Regional da SOBER Nordeste**, Mossoró–RN, 2016.
-
-## 🗣️ Talks and Lectures
-
-1. **SILVA, M. R.** *Informativo Econômico.* 2017.  
-2. **SILVA, M. R.; ALVES, K. L. A.** *A crise hídrica brasileira.* 2016.  
-3. **SILVA, M. R.; ALVES, K. L. A.** *A escassez de água no Brasil: estamos ou não em uma crise hídrica.* 2015.  
-4. **SILVA, M. R.; NASCIMENTO, J. C.** *A polêmica CPMF: seus impactos para a economia brasileira.* 2015.
 
 ## 🖼️ Posters
 

@@ -104,27 +104,6 @@ Isaura de Farias Melo. *Análise da eficiência dos gastos em saúde dos municí
 
 ---
 
-## 🎟️ Conference and Event Participation
-
-- 9th World One Health Congress, Lisbon (2026)  
-- 46º Encontro da Sociedade Brasileira de Econometria – SBE (2024)  
-- 52º Encontro Nacional de Economia da ANPEC (2024)  
-- 51º Encontro Nacional de Economia da ANPEC (2023)  
-- XIII SOBER Nordeste (2019)  
-- XII SOBER Nordeste (2017)  
-- 54º Congresso da SOBER, Maceió (2016)  
-- XI Congresso Regional da SOBER Nordeste, Mossoró (2016)  
-- 3º Encontro Interdisciplinar da Paraíba (2016)  
-- II Simpósio Acadêmico de Economia (2016)  
-- XIV Fórum Paraibano de Grupos PET (2016)  
-- Seminar "Lições do mestre Celso Furtado" (2016)  
-- Seminars "Economia brasileira em desalinho", "Economia em debate", "Economia em debate nas escolas" and "A crise hídrica no Brasil: panorama atual e perspectivas" (2015)  
-- VIII Jornada Acadêmica, 20º Ciclo de Debates and VI Conjuntura em Debate (2014)  
-- Encontro Regional de Estudantes de Economia (2014)  
-- XVII Ciclo de Debates em Economia (2012)
-
----
-
 ## 🌐 Languages
 
 - **English:** Good reading, good comprehension, reasonable speaking and writing  
