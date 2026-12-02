@@ -22,7 +22,8 @@ CNPq Junior Postdoctoral (PDJ) fellow at **INCT IATS-CARE**.
 
 ### **MSc in Economics – UFRN (2018–2020)**  
 **Dissertation:** Determinants of Microcephaly in the Northeast (Econometric-Spatial Analysis)  
-Supervisor: Janaína Alves  
+Supervisor: Janaína da Silva Alves  
+Co-supervisor: Diego de Maria André  
 Keywords: AEDE, Spatial Tobit, Microcephaly
 
 ### **BA in Economics – UFCG (2012–2017)**  
