@@ -65,8 +65,7 @@ Graduate-level quantitative methods course (Master’s/PhD program)
 ### PPGGES/UFPE — Graduate Program in Health Management and Economics
 
 **Teaching Assistant – Statistical and Econometric Methods (August – December 2026)**  
-Supervisor: Giuseppe Trevisan  
-Problem sets with worked solutions, office hours, exam review sessions and software support
+Supervisor: Giuseppe Trevisan
 
 ---
 
