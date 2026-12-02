@@ -10,6 +10,7 @@ permalink: /projects/
 **CNPq · INCT (2026–present)**  
 National Institute of Science and Technology on assessment and knowledge translation for chronic and neglected diseases.  
 Subproject: impact of climate change on the costs of poverty-related diseases for health systems and households.  
+Coordinator: Noemia Teixeira de Siqueira Filha. Team: Ulisses Montarroyos, Celina Martelli and Cynthia Braga.  
 Role: CNPq Junior Postdoctoral fellow (PDJ, October 2026–present); previously DTI-B fellow (May–August 2026).
 
 ---
@@ -33,9 +34,26 @@ over time and across regions, applied to the recent evolution of personal and re
 
 ## Socio-environmental determinants of Chikungunya chronification  
 **UFPE (2022–present)**  
+Coordinator: Moacyr Jesus Barreto de Melo Rego. Team: Tatiane Almeida de Menezes and Maria Isabel Souza.  
 Analysis of long-term Chikungunya symptoms and their effects on labor market outcomes.  
 Methods include georeferenced longitudinal microdata (REPLICK, CADUNICO, RAIS),  
 estimating impacts on absenteeism, job exit, and vulnerability.
+
+---
+
+## Tutorial Education Program (PET Economics)
+**UFCG · FNDE (2015–2017)**  
+Coordinator: Karla Vanessa Batista da Silva Leite  
+Teaching, research and outreach activities as a PET fellow.
+
+---
+
+# Research Groups
+
+- **INCT IATS-CARE** (2026–present)  
+- **NEAC/UFRN** (2019–present)  
+- **GAPPE/UFPE** (2024–2025): evaluation and technical reports for the Cisternas (Segunda Água) and Fomento Rural programs  
+- **GAACE/UFCG** — Grupo de Análise e Acompanhamento de Conjuntura Econômica (2015–2018): semi-annual and annual bulletins on the Brazilian economy; reviewer and organizer of the journal *Conjuntura: uma leitura alternativa* (ISSN 3085-6841)
 
 ---
 
@@ -46,7 +64,7 @@ estimating impacts on absenteeism, job exit, and vulnerability.
 
 Supervisors:  
 - Marco Gonzalez-Navarro (UC Berkeley)  
-- Vitor Pereira (ENAP)  
+- Vitor Pereira (UFRJ)  
 - Breno Sampaio (UFPE)  
 - Dimitri Szerman (Amazon)  
 

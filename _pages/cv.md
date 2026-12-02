@@ -74,6 +74,57 @@ Supervisor: Janaina Alves
 
 ---
 
+## 🧑‍🏫 Supervision and Examination Committees
+
+### **Undergraduate thesis supervision**  
+Isaura de Farias Melo. *Análise da eficiência dos gastos em saúde dos municípios de Alagoas na redução da mortalidade infantil: uma abordagem utilizando a Análise Envoltória de Dados.* BA in Economics, Federal University of Alagoas (UFAL), 2023.
+
+### **Examination committees**  
+- Undergraduate thesis committee, BA in Economics, UFAL (2023)  
+- Selection committee for the PET Economics tutor, UFCG (2017)  
+- Selection committee of GAACE, UFCG (2016)  
+- Selection committee of PET Economics, UFCG (2016)
+
+---
+
+## 🔎 Peer Review and Editorial Activity
+
+- **Co-reviewer — *Nature Communications* (2025)**, in collaboration with Noemia Teixeira de Siqueira Filha (University of York)  
+- **Editorial board member and reviewer — *Conjuntura: uma leitura alternativa* (2016–2017)**
+
+---
+
+## 🗓️ Event Organization
+
+- Minicurso sobre Elaboração de Artigos Científicos em Economia (2016)  
+- Simpósio Acadêmico de Economia (2016)  
+- XXI Ciclo de Debates — 80 anos da Teoria Geral: a importância e atualidade do pensamento de Keynes (2016)  
+- Economia em debate nas escolas (2015)  
+- O PL 4330 e seus impactos para a classe trabalhadora (2015)
+
+---
+
+## 🎟️ Conference and Event Participation
+
+- 9th World One Health Congress, Lisbon (2026)  
+- 46º Encontro da Sociedade Brasileira de Econometria – SBE (2024)  
+- 52º Encontro Nacional de Economia da ANPEC (2024)  
+- 51º Encontro Nacional de Economia da ANPEC (2023)  
+- XIII SOBER Nordeste (2019)  
+- XII SOBER Nordeste (2017)  
+- 54º Congresso da SOBER, Maceió (2016)  
+- XI Congresso Regional da SOBER Nordeste, Mossoró (2016)  
+- 3º Encontro Interdisciplinar da Paraíba (2016)  
+- II Simpósio Acadêmico de Economia (2016)  
+- XIV Fórum Paraibano de Grupos PET (2016)  
+- Seminar "Lições do mestre Celso Furtado" (2016)  
+- Seminars "Economia brasileira em desalinho", "Economia em debate", "Economia em debate nas escolas" and "A crise hídrica no Brasil: panorama atual e perspectivas" (2015)  
+- VIII Jornada Acadêmica, 20º Ciclo de Debates and VI Conjuntura em Debate (2014)  
+- Encontro Regional de Estudantes de Economia (2014)  
+- XVII Ciclo de Debates em Economia (2012)
+
+---
+
 ## 🌐 Languages
 
 - **English:** Good reading, good comprehension, reasonable speaking and writing  
