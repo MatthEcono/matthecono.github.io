@@ -52,17 +52,21 @@ Endline of the randomized controlled trial of the Fomento Rural and Cisternas Se
 
 ## 🎓 Graduate Teaching
 
-### **Teaching Assistant – Statistical and Econometric Methods (PPGGES/UFPE, August – December 2026)**  
+### PIMES/UFPE — Graduate Program in Economics (Master’s/PhD)
+
+**Teaching Assistant – Econometrics I (2024)**  
+Supervisor: Henrique V. P. Fonseca  
+Graduate-level quantitative methods course (Master’s/PhD program)
+
+**Teaching Assistant – Econometrics I (2023)**  
+Supervisor: Henrique V. P. Fonseca  
+Graduate-level quantitative methods course (Master’s/PhD program)
+
+### PPGGES/UFPE — Graduate Program in Health Management and Economics
+
+**Teaching Assistant – Statistical and Econometric Methods (August – December 2026)**  
 Supervisor: Giuseppe Trevisan  
-Graduate Program in Health Management and Economics
-
-### **Teaching Assistant – Econometrics I (PIMES/UFPE, 2024)**  
-Supervisor: Henrique V. P. Fonseca  
-Graduate-level quantitative methods course (Master’s/PhD program)
-
-### **Teaching Assistant – Econometrics I (PIMES/UFPE, 2023)**  
-Supervisor: Henrique V. P. Fonseca  
-Graduate-level quantitative methods course (Master’s/PhD program)
+Problem sets with worked solutions, office hours, exam review sessions and software support
 
 ---
 
