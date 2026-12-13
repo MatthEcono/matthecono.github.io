@@ -7,11 +7,11 @@ author_profile: true
 
 ## About me
 
-I hold a **PhD in Economics from the Federal University of Pernambuco (PIMES/UFPE)**, defended in September 2026, and I am a **CNPq Junior Postdoctoral (PDJ) fellow**. During the PhD I completed a six-month visiting research period (sandwich PhD) at the University of York. I hold a Master’s degree in Economics from the **Federal University of Rio Grande do Norte (UFRN)** and a Bachelor’s degree in Economics from the **Federal University of Campina Grande (UFCG)**.
+I am an economist and a **CNPq Junior Postdoctoral Fellow (PDJ)** at INCT IATS-CARE. My **PhD in Economics** is from the **Federal University of Pernambuco (PIMES/UFPE)**, defended in September 2026, and included a six-month visiting period at the **University of York**. Before that, I completed a Master’s degree in Economics at the **Federal University of Rio Grande do Norte (UFRN)** and a Bachelor’s degree in Economics at the **Federal University of Campina Grande (UFCG)**.
 
-I have experience with **data analysis, georeferencing, administrative microdata, impact evaluation, and applied econometric methods**. I have also worked as a **teaching assistant and monitor in Econometrics and Regional Economics**.
+My research examines how climate shocks and urban sanitation affect dengue, chikungunya and Zika, and how much public spending these diseases require. The work combines **georeferenced administrative microdata, causal inference and spatial econometrics**, and builds on earlier experience with the impact evaluation of social programs. In teaching, I have served as a **teaching assistant in Econometrics and in Regional Economics**.
 
-I have **published articles in scientific journals** and **presented research at major national and international conferences**, such as **ANPEC, SOBER and the World One Health Congress (WOHC 2026, Lisbon)**.
+My publications include an article in ***Health Policy and Planning*** (2026), and recent work was presented at **ANPEC** and at the **World One Health Congress (WOHC 2026, Lisbon)**.
 
 **Research Interests**  
 - Health Economics  
@@ -26,11 +26,11 @@ I have **published articles in scientific journals** and **presented research at
 
 ## Sobre mim
 
-Sou **doutor em Economia pela Universidade Federal de Pernambuco (PIMES/UFPE)**, com defesa em setembro de 2026, e **bolsista de Pós-Doutorado Júnior (PDJ) do CNPq**. Durante o doutorado, realizei um período de seis meses de doutorado sanduíche na University of York. Possuo **mestrado em Economia pela UFRN** e **graduação pela UFCG**.
+Sou economista e **bolsista de Pós-Doutorado Júnior (PDJ) do CNPq** no INCT IATS-CARE. Fiz o **doutorado em Economia na Universidade Federal de Pernambuco (PIMES/UFPE)**, com defesa em setembro de 2026 e um período sanduíche de seis meses na **University of York**. Antes disso, concluí o **mestrado em Economia na UFRN** e a **graduação em Ciências Econômicas na UFCG**.
 
-Tenho experiência com **análise de dados, georreferenciamento, bases administrativas, avaliação de impacto e métodos econométricos aplicados**. Atuei também como **monitor e estagiário docente** nas áreas de **Econometria e Economia Regional**.
+Minha pesquisa examina como choques climáticos e o saneamento urbano afetam a dengue, a chikungunya e a zika, e quanto gasto público essas doenças exigem. O trabalho combina **microdados administrativos georreferenciados, inferência causal e econometria espacial**, e se apoia em experiência anterior com avaliação de impacto de programas sociais. Na docência, atuei como **monitor e estagiário docente** em **Econometria e Economia Regional**.
 
-Possuo **artigos publicados em periódicos científicos** e **trabalhos apresentados em congressos nacionais e internacionais**, como a **ANPEC, a SOBER e o World One Health Congress (WOHC 2026, Lisboa)**.
+Entre as publicações está um artigo na ***Health Policy and Planning*** (2026), e os trabalhos mais recentes foram apresentados na **ANPEC** e no **World One Health Congress (WOHC 2026, Lisboa)**.
 
 📌 **Áreas de interesse:** Economia da Saúde | Avaliação de Políticas Públicas | Econometria Espacial | Mercado de Trabalho  
 📍 **Atualmente em:** Recife, Brasil  
