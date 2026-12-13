@@ -48,7 +48,7 @@ Monthly municipal panel for Brazil (2015–2025) linking health, public finance,
 CHORUS consortium (Universities of Leeds and York) on urban health systems in Bangladesh, Ghana, Nepal and Nigeria.  
 Supervisor: Helen Elsey
 
-### **Research Assistant, Impact Evaluation – GAPPE/UFPE and Ministry of Social Development (2024–2025)**  
+### **Research Assistant, Impact Evaluation – GAPPE/UFPE and Ministry of Social Development (Feb 2023–Apr 2024)**  
 Randomized controlled trial of the *Fomento Rural* and *Cisternas Segunda Água* programs.
 
 ---

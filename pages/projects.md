@@ -37,7 +37,7 @@ estimating impacts on absenteeism, job exit, and vulnerability.
 # Research Assistance
 
 ### RCT Impact Evaluation – Fomento Rural  
-**GAPPE–UFPE & Ministry of Social Development (2025)**  
+**GAPPE–UFPE & Ministry of Social Development (Feb 2023–Apr 2024)**  
 
 Supervisors:  
 - Marco Gonzalez-Navarro (UC Berkeley)  

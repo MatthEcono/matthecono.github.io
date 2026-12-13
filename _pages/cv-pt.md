@@ -48,7 +48,7 @@ Painel municipal mensal do Brasil (2015–2025) com registros de saúde, finanç
 Consórcio CHORUS (University of Leeds e University of York), sobre sistemas urbanos de saúde em Bangladesh, Gana, Nepal e Nigéria.  
 Supervisora: Helen Elsey
 
-### **Assistente de Pesquisa, Avaliação de Impacto – GAPPE/UFPE e Ministério do Desenvolvimento Social (2024–2025)**  
+### **Assistente de Pesquisa, Avaliação de Impacto – GAPPE/UFPE e Ministério do Desenvolvimento Social (fev/2023–abr/2024)**  
 Ensaio controlado aleatorizado dos programas *Fomento Rural* e *Cisternas Segunda Água*.
 
 ---
