@@ -22,6 +22,21 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Compile CV PDFs
+        uses: xu-cheng/latex-action@v3
+        continue-on-error: true
+        with:
+          working_directory: cv
+          root_file: |
+            cv_academic_en.tex
+            cv_academico_pt.tex
+
+      - name: Copy CV PDFs into the site
+        run: |
+          if [ -f cv/cv_academic_en.pdf ]; then cp cv/cv_academic_en.pdf assets/files/CV_Mattheus_Rodrigues.pdf; fi
+          if [ -f cv/cv_academico_pt.pdf ]; then cp cv/cv_academico_pt.pdf assets/files/CV_Mattheus_Rodrigues_PT.pdf; fi
+          ls -l assets/files
+
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:

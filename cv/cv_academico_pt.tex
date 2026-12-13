@@ -1,0 +1,237 @@
+\documentclass[a4paper,10.5pt]{article}
+
+% ----------------------------------------------------------
+% PACKAGES AND CONFIG
+% ----------------------------------------------------------
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[portuguese]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{ragged2e}
+\usepackage{etoolbox}
+\usepackage{lastpage}
+\input{glyphtounicode}
+
+\usepackage{newpxtext}
+\linespread{1.04}
+\usepackage[T1]{fontenc}
+
+% Page style clean
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\footnotesize\color{gray}Mattheus Rodrigues da Silva \textbullet\ Curr\'iculo \textbullet\ p\'agina \thepage/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.45in}
+\addtolength{\evensidemargin}{-0.45in}
+\addtolength{\textwidth}{0.90in}
+\addtolength{\topmargin}{-.55in}
+\addtolength{\textheight}{1.05in}
+
+% URL style
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\setlength{\footskip}{18pt}
+
+% Section formatting
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% For Unicode -> PDF
+\pdfgentounicode=1
+
+% Custom commands
+\newcommand{\cvitem}[1]{
+  \item\small{{#1\vspace{1pt}}}
+}
+
+\newcommand{\cvheading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      {\textbf{#1}} & #2 \\
+      {\small\textit{#3}} & {\small #4} \\
+    \end{tabular*}\vspace{1pt}
+}
+
+\newcommand{\cvheadingstart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\cvheadingend}{\end{itemize}}
+
+\newcommand{\cvitemstart}{\begin{itemize}[label=\textopenbullet, leftmargin=0.15in, topsep=0pt]\justifying}
+\newcommand{\cvitemend}{\end{itemize}\vspace{2pt}}
+
+% Improve spacing globally
+\setlist[itemize]{topsep=1pt, itemsep=1.5pt, parsep=0pt}
+
+% ----------------------------------------------------------
+% DOCUMENT START
+% ----------------------------------------------------------
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Mattheus Rodrigues da Silva}\\[3pt]
+  {\small Economista \textbullet\ Doutor em Economia (PIMES/UFPE) \textbullet\ Pós-doutorando PDJ/CNPq, INCT IATS-CARE}\\[5pt]
+
+  \small
+  \faEnvelope\ \href{mailto:mattheusr36@gmail.com}{mattheusr36@gmail.com}
+  $\diamond$
+  \href{mailto:mattheus.rodrigues@ufpe.br}{mattheus.rodrigues@ufpe.br}
+  $\diamond$
+  \faMapMarker\ Recife, PE, Brasil\\[2pt]
+  \href{http://lattes.cnpq.br/4766159462000923}{Lattes: 4766159462000923}
+  $\diamond$
+  \href{https://orcid.org/0000-0001-8382-8791}{ORCID: 0000-0001-8382-8791}
+  $\diamond$
+  \href{https://matthecono.github.io}{matthecono.github.io}
+  $\diamond$
+  \href{https://github.com/MatthEcono}{github.com/MatthEcono}
+\end{center}
+
+\section{Perfil}
+
+\small\justifying
+Economista com pesquisa em economia da saúde, clima e doenças infecciosas e avaliação de políticas públicas. Doutor em Economia pelo PIMES/UFPE, com período sanduíche na University of York, e bolsista de pós-doutorado júnior do CNPq no INCT IATS-CARE. Trabalha com métodos de inferência causal e econometria espacial aplicados a bases administrativas de saúde, finanças públicas e clima em escala municipal.
+\normalsize\raggedright
+
+\section{Formação Acadêmica}
+
+\cvheadingstart
+
+  \cvheading
+    {Doutorado em Economia (bolsista CAPES)}{2022 -- 2026}
+    {UFPE, Programa de Pós-Graduação em Economia (PIMES)}{Recife, PE}
+  \cvitemstart
+    \cvitem{Tese: \textit{Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika: evidências em escala regional e intraurbana no Nordeste do Brasil}. Defesa em 16/09/2026. Orientadora: Profa. Dra. Tatiane Almeida de Menezes.}
+    \cvitem{Doutorado sanduíche (CAPES/PDSE): University of York, Department of Health Sciences, set/2025 -- fev/2026. Supervisora: Profa. Dra. Helen Elsey.}
+  \cvitemend
+
+  \cvheading
+    {Mestrado em Economia (bolsista CAPES)}{2018 -- 2020}
+    {Universidade Federal do Rio Grande do Norte (UFRN), PPECO}{Natal, RN}
+  \cvitemstart
+    \cvitem{Dissertação: \textit{Determinantes da microcefalia no Nordeste: uma análise econométrica-espacial para a epidemia de 2016}. Orientadora: Profa. Dra. Janaina da Silva Alves.}
+  \cvitemend
+
+  \cvheading
+    {Bacharelado em Ciências Econômicas (bolsista PET/FNDE)}{2012 -- 2017}
+    {Universidade Federal de Campina Grande (UFCG)}{Campina Grande, PB}
+
+\cvheadingend
+
+\section{Experiência em Pesquisa}
+
+\cvheadingstart
+
+  \cvheading
+    {Bolsista de Pós-Doutorado Júnior (PDJ/CNPq)}{out/2026 -- atual}
+    {INCT IATS-CARE}{Recife, PE}
+  \cvitemstart
+    \cvitem{Instituição de execução: UFMG; pesquisa sediada na UPE. Subprojeto sobre o impacto das mudanças climáticas no custo, para os sistemas de saúde e para as famílias, das doenças agravadas pela pobreza.}
+  \cvitemend
+
+  \cvheading
+    {Bolsista de Desenvolvimento Tecnológico e Industrial (DTI-B/CNPq)}{mai/2026 -- ago/2026}
+    {INCT IATS-CARE}{Recife, PE}
+  \cvitemstart
+    \cvitem{Construção e validação de painel municipal mensal nacional (5.570 municípios, 2015 -- 2025) integrando SINAN, SIH, SIA, CNES, SIOPS, FNS, SICONFI, SNIS, LIRAa e clima de reanálise.}
+    \cvitem{Mensuração do gasto público associado a arboviroses em duas vias: assistencial (internações e procedimentos do SUS) e de resposta ao evento (transferências de vigilância e de defesa civil).}
+  \cvitemend
+
+  \cvheading
+    {Pesquisador Visitante (Doutorado Sanduíche CAPES/PDSE)}{set/2025 -- fev/2026}
+    {University of York, Department of Health Sciences}{York, Reino Unido}
+  \cvitemstart
+    \cvitem{Consórcio CHORUS (University of Leeds e University of York), sobre sistemas urbanos de saúde em Bangladesh, Gana, Nepal e Nigéria, financiado pelo FCDO/UK. Coautoria de artigo em \textit{Health Policy and Planning} (2026).}
+  \cvitemend
+
+  \cvheading
+    {Assistente de Pesquisa -- Avaliação de Impacto}{2024 -- 2025}
+    {GAPPE/UFPE e Ministério do Desenvolvimento Social}{Recife, PE}
+  \cvitemstart
+    \cvitem{Ensaio controlado aleatorizado dos programas Fomento às Atividades Produtivas Rurais e Cisternas Segunda Água: integração de bases administrativas e construção de indicadores. Supervisão: Marco Gonzalez-Navarro (UC Berkeley), Vitor Pereira (UFRJ), Breno Sampaio (UFPE), Dimitri Szerman (Amazon).}
+  \cvitemend
+
+\cvheadingend
+
+\section{Docência}
+
+\cvheadingstart
+
+  \cvheading
+    {Monitor -- Métodos Estatísticos e Econométricos (PES903)}{2026.2}
+    {UFPE, Programa de Pós-Graduação em Gestão e Economia da Saúde (PPGGES)}{Recife, PE}
+  \cvitemstart
+    \cvitem{Estatística, probabilidade e regressão aplicadas a dados de saúde. Supervisor: Prof. Dr. Giuseppe Trevisan.}
+  \cvitemend
+
+  \cvheading
+    {Monitorias e estágios em docência}{2019 -- 2024}
+    {UFPE (PIMES e Departamento de Economia) e UFRN (PPECO)}{}
+  \cvitemstart
+    \cvitem{Econometria I no PIMES/UFPE, mestrado e doutorado (2023, 2024); Economia Regional I na UFPE, graduação (2024); Introdução à Econometria na UFRN, graduação (2019).}
+  \cvitemend
+
+\cvheadingend
+
+\section{Publicações}
+
+\cvitemstart
+  \cvitem{Gadeka, D. D. et al. (incl. \textbf{da Silva, M. R.}, Siqueira-Filha, N. T., Elsey, H.). Exploring the roles of informal healthcare providers in urban settings to improve access and quality of care for the urban poor: experience from Bangladesh, Ghana, Nepal and Nigeria. \textit{Health Policy and Planning}, czag087, 2026.}
+  \cvitem{\textbf{Silva, M. R.}; Trovão, C. J. B. M.; Souza, D. M. Perfil socioeconômico do trabalhador agrícola no Brasil: uma análise regional no período de 2011 e 2015. \textit{Revista da ABET}, v. 20, p. 456--476, 2021.}
+  \cvitem{Souza, D. M.; Trovão, C. J. B. M.; \textbf{Silva, M. R.}; Melo, J. W. F. Caracterização histórica do mercado de trabalho no Brasil: da consolidação à reforma trabalhista. \textit{Revista de Desenvolvimento Econômico}, v. 2, p. 102--134, 2021.}
+  \cvitem{\textbf{Silva, M. R.}; Schmidt Filho, R.; Souza, D. M.; Bezerra, F. K. T. Exportações, inserção comercial e especialização produtiva: uma análise para os produtos primários brasileiros entre 2001 e 2016. \textit{Estudo \& Debate}, v. 27, p. 46--67, 2020.}
+  \cvitem{Souza, D. M.; Trovão, C. J. B. M.; \textbf{Silva, M. R.}; Santos, J. O. Informalidade no mercado de trabalho: abordagens conceituais e evolução histórica. \textit{Pesquisa \& Debate}, v. 32, p. 101--128, 2020.}
+  \cvitem{Souza, D. M.; Trovão, C. J. B. M.; \textbf{Silva, M. R.}; Melo, J. W. F. Informalidade no Brasil: aspectos socioeconômicos dos trabalhadores informais sob a ótica regional. \textit{Interface}, v. 15, p. 142--165, 2019.}
+  \cvitem{Miranda, E. A. A.; Alves, K. L. A.; \textbf{Silva, M. R.}; Lopes, R. A. Insumos energéticos no Brasil: uma análise da competitividade do setor. In: Miranda, M. C. A. (Org.). \textit{Ensaios sobre Desenvolvimento Agrícola}. Campina Grande: Marcone, 2017, p. 11--28.}
+\cvitemend
+
+\section{Trabalhos em Congressos e em Andamento}
+
+\cvitemstart
+  \cvitem{\textit{Mais que a soma das partes: choques compostos de calor e seca e a transmissão de arboviroses no Nordeste do Brasil} (com T. A. Menezes, C. M. T. Martelli e N. T. Siqueira Filha). 54º Encontro Nacional de Economia (ANPEC), Foz do Iguaçu, dez/2026.}
+  \cvitem{\textit{Compound heat-drought events as datable early-warning signals for arbovirus outbreaks: causal evidence from Northeast Brazil}. 9\textsuperscript{th} World One Health Congress, Lisboa, set/2026. Apresentação oral, sessão Late Breakers.}
+  \cvitem{\textit{Drought incidence, humidity dynamics, and chikungunya in Brazilian municipalities}. 9\textsuperscript{th} World One Health Congress, Lisboa, set/2026. Pôster.}
+  \cvitem{\textit{Síndrome congênita do Zika vírus: uma análise espacial dos determinantes da epidemia de 2015--2016 nos municípios brasileiros}. 51º Encontro Nacional de Economia (ANPEC), Rio de Janeiro, 2023.}
+  \cvitem{\textit{Impacto do bônus educacional na proficiência em português e matemática nas escolas de Pernambuco} (com R. C. S. Ferreira e outros). 51º Encontro Nacional de Economia (ANPEC), Rio de Janeiro, 2023.}
+  \cvitem{Em andamento: \textit{Do Sanitation Interventions Triggered by Citizen Requests Reduce Chikungunya Transmission? Evidence from Recife}; \textit{Integrating climate and economic data on the epidemiology of dengue, Zika and chikungunya in Brazil, 2015--2025} (\textit{data descriptor}).}
+\cvitemend
+
+\section{Bancas e Atividades Acadêmicas}
+
+\cvitemstart
+  \cvitem{Banca de doutorado: José Ferreira Tonéo Júnior, \textit{Assimetrias nas transferências do Fundo de Participação dos Municípios e mortalidade prematura por doenças socialmente determinadas no Brasil, 2018--2025}. Programa de Pós-Graduação em Inovação Terapêutica (PPGIT/UFPE), dez/2026.}
+  \cvitem{Banca de trabalho de conclusão de curso: Thiago Paulino da Silva, \textit{Análise do mercado de trabalho em Tecnologia da Informação em Caruaru no contexto da interiorização do Porto Digital}. Ciências Econômicas, UFPE, Campus Agreste, dez/2026.}
+  \cvitem{Parecerista da \textit{Nature Communications} (2025). Orientação de TCC em Economia (UFAL, 2023).}
+\cvitemend
+
+\section{Métodos e Ferramentas}
+
+\cvitemstart
+  \cvitem{\textbf{Inferência causal:} diferenças em diferenças com adoção escalonada (Callaway-Sant'Anna, de Chaisemartin-D'Haultf\oe uille, Sun-Abraham, Borusyak-Jaravel-Spiess), variáveis instrumentais, estudos de evento, inferência por aleatorização, Poisson/PPML com efeitos fixos, erros-padrão espaciais (Conley), RCT.}
+  \cvitem{\textbf{Bases de dados:} SIH, SIA, CNES, SIOPS, SINAN, FNS, SICONFI, SNIS, LIRAa, RAIS, CadÚnico, Censo/SIDRA, clima de reanálise (ERA5-Land, BR-DWGD) e índices de seca (SPEI/SPI).}
+  \cvitem{\textbf{Software:} R, Python, Stata, SQL/BigQuery, Git, \LaTeX, QGIS.}
+\cvitemend
+
+\section{Informações Adicionais}
+
+\cvitemstart
+  \cvitem{\textbf{Idiomas:} português (nativo), inglês e espanhol.}
+  \cvitem{\textbf{Formação complementar:} ENAP: Avaliação de Impacto de Programas e Políticas Sociais (36h, 2021), Análise Ex Ante de Políticas Públicas (40h, 2020), Estatística (20h, 2020); SIOPS (AVASUS/Ministério da Saúde, 60h, 2026); Contabilidade de Custos em Saúde Pública (AVASUS/Ministério da Saúde, 30h, 2026); Avaliações Econômicas e Análise de Impacto Orçamentário (Hospital Alemão Oswaldo Cruz/PROADI-SUS, 20h, 2026).}
+  \cvitem{\textbf{Bolsas:} PET/FNDE (graduação), CAPES (mestrado e doutorado), CAPES/PDSE (doutorado sanduíche), CNPq (DTI-B e PDJ).}
+\cvitemend
+
+\end{document}
