@@ -14,8 +14,8 @@ PhD in Economics from **UFPE (PIMES)**, with a doctoral exchange at the **Univer
 
 ## 🎓 Academic Background
 
-### **Postdoctoral Fellow (CNPq PDJ) – UPE (2026–present)**  
-INCT IATS CARE
+### **Postdoctoral Fellow (CNPq PDJ) – INCT IATS CARE (Oct 2026–present)**  
+Host institution: UFMG · Research based at UPE
 
 ### **PhD in Economics – UFPE (2022–2026)**  
 *Sandwich period at the University of York*  
