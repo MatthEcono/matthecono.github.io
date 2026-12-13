@@ -4,42 +4,62 @@ title: "Curriculum Vitae"
 permalink: /cv/
 ---
 
+🇬🇧 English · [🇧🇷 Português](/cv-pt/)
+
 ## 👤 About Me
 
-Economist with experience in **Health Economics**, **Spatial Econometrics**,  
-**Regional Economics**, **Labor**, and **Education**.  
-PhD in Economics from **UFPE (PIMES)**, with a doctoral exchange at the **University of York**.
+Economist working on **Health Economics**, **Climate and Infectious Diseases**,  
+**Spatial Econometrics** and **Public Policy Evaluation**.  
+PhD in Economics from **UFPE (PIMES)**, with a visiting period at the **University of York**.  
+Currently a **CNPq Junior Postdoctoral Fellow (PDJ)** at INCT IATS-CARE.
 
 ---
 
 ## 🎓 Academic Background
 
-### **Postdoctoral Fellow (CNPq PDJ) – INCT IATS CARE (Oct 2026–present)**  
+### **Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct 2026–present)**  
 Host institution: UFMG · Research based at UPE
 
 ### **PhD in Economics – UFPE (2022–2026)**  
-*Sandwich period at the University of York*  
-**Thesis:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika* (Climate shocks and sanitation services in the incidence of dengue, chikungunya and Zika)  
+*Visiting period (CAPES/PDSE) at the University of York, Department of Health Sciences (Sep 2025–Feb 2026)*  
+**Thesis:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika: evidências em escala regional e intraurbana no Nordeste do Brasil* (Climate shocks and sanitation services in the incidence of dengue, chikungunya and Zika: evidence at regional and intra-urban scale in Northeast Brazil)  
 **Supervisors:** Tatiane Almeida de Menezes; Helen Elsey (York)  
-**Defended:** September 2026
+**Defended:** 16 September 2026
 
 ### **MSc in Economics – UFRN (2018–2020)**  
-**Dissertation:** Determinants of Microcephaly in the Northeast (Econometric-Spatial Analysis)  
-Supervisor: Janaína Alves  
-Keywords: AEDE, Spatial Tobit, Microcephaly
+**Dissertation:** *Determinantes da microcefalia no Nordeste: uma análise econométrica-espacial para a epidemia de 2016* (Determinants of microcephaly in Northeast Brazil: a spatial econometric analysis of the 2016 epidemic)  
+Supervisor: Janaina da Silva Alves
 
 ### **BA in Economics – UFCG (2012–2017)**  
 Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Século XXI*
 
 ---
 
-## 🎓 Graduate Teaching (Master’s/PhD – PIMES/UFPE)
+## 🔬 Research Experience
 
-### **Teaching Assistant – Econometrics I (2024)**  
+### **CNPq DTI-B Research Fellow – INCT IATS-CARE (May–Aug 2026)**  
+Monthly municipal panel for Brazil (2015–2025) linking health, public finance, sanitation and climate records; measurement of public spending associated with arboviruses.
+
+### **Visiting Researcher – University of York, Department of Health Sciences (Sep 2025–Feb 2026)**  
+CHORUS consortium (Universities of Leeds and York) on urban health systems in Bangladesh, Ghana, Nepal and Nigeria.  
+Supervisor: Helen Elsey
+
+### **Research Assistant, Impact Evaluation – GAPPE/UFPE and Ministry of Social Development (2024–2025)**  
+Randomized controlled trial of the *Fomento Rural* and *Cisternas Segunda Água* programs.
+
+---
+
+## 🎓 Graduate Teaching
+
+### **Teaching Assistant – Statistical and Econometric Methods (PPGGES/UFPE, 2026)**  
+Supervisor: Giuseppe Trevisan  
+Graduate Program in Health Management and Economics
+
+### **Teaching Assistant – Econometrics I (PIMES/UFPE, 2024)**  
 Supervisor: Henrique V. P. Fonseca  
 Graduate-level quantitative methods course (Master’s/PhD program)
 
-### **Teaching Assistant – Econometrics I (2023)**  
+### **Teaching Assistant – Econometrics I (PIMES/UFPE, 2023)**  
 Supervisor: Henrique V. P. Fonseca  
 Graduate-level quantitative methods course (Master’s/PhD program)
 
@@ -69,6 +89,15 @@ Supervisor: Denis Fernandes Alves
 
 ---
 
+## 📝 Publications and Conferences
+
+- **Journal articles:** 6, including *Health Policy and Planning* (2026)  
+- **Recent conference papers:** 54th ANPEC Meeting (Foz do Iguaçu, December 2026); 9th World One Health Congress (Lisbon, September 2026), oral presentation and poster; 51st ANPEC Meeting (2023)
+
+Full list on the [Research](/research/) page.
+
+---
+
 ## 🌐 Languages
 
 - **English:** Good reading, good comprehension, reasonable speaking and writing  
@@ -78,20 +107,22 @@ Supervisor: Denis Fernandes Alves
 
 ## 📚 Complementary Training
 
-- **Impact Evaluation of Social Programs** – ENAP  
+- **Impact Evaluation of Social Programs and Policies** – ENAP  
 - **Ex Ante Policy Analysis** – ENAP  
-- **Statistics Course** – ENAP  
+- **Statistics** – ENAP  
+- **SIOPS: Information System on Public Health Budgets** – AVASUS/Ministry of Health  
+- **Cost Accounting in Public Health** – AVASUS/Ministry of Health  
+- **Economic Evaluation and Budget Impact Analysis** – Hospital Alemão Oswaldo Cruz/PROADI-SUS  
 - **International Relations Foundations** – FGV  
-- **Financial Mathematics** – CIEE  
 
 ---
 
 ## 🔍 Research Areas
 
 - Health Economics  
+- Climate and Infectious Diseases  
 - Spatial Econometrics  
-- Infectious Disease Modeling  
-- Climate & Environment  
+- Public Policy Evaluation  
 - Regional Economics  
 
 ---
@@ -101,11 +132,11 @@ Supervisor: Denis Fernandes Alves
 - **Lattes CV:** https://lattes.cnpq.br/4766159462000923  
 - **Email:** mattheusr36@gmail.com  
 - **ORCID:** https://orcid.org/0000-0001-8382-8791
-- 
-## 📄 Download CV (PDF)
-You can download my full CV here:
 
-👉 **[Download CV – PDF](https://matthecono.github.io/assets/files/CV_Mattheus_Rodrigues.pdf)**
+## 📄 Download CV (PDF)
+
+👉 **[Download CV – English (PDF)](https://matthecono.github.io/assets/files/CV_Mattheus_Rodrigues.pdf)**  
+👉 **[Baixar currículo – Português (PDF)](https://matthecono.github.io/assets/files/CV_Mattheus_Rodrigues_PT.pdf)**
 
 
 ---
