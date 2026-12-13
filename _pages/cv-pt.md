@@ -21,7 +21,7 @@ Atualmente **bolsista de Pós-Doutorado Júnior (PDJ) do CNPq** no INCT IATS-CAR
 Instituição de execução: UFMG · Pesquisa sediada na UPE
 
 ### **Doutorado em Economia – UFPE (2022–2026)**  
-*Doutorado sanduíche (CAPES/PDSE) na University of York, Department of Health Sciences (set/2025–fev/2026)*  
+*Doutorado sanduíche (CAPES/PDSE) na University of York, Department of Health Sciences, York, Reino Unido (set/2025–fev/2026)*  
 **Tese:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika: evidências em escala regional e intraurbana no Nordeste do Brasil*  
 **Orientação:** Tatiane Almeida de Menezes; Helen Elsey (York)  
 **Defesa:** 16 de setembro de 2026
@@ -37,10 +37,15 @@ Monografia: *Inserção Comercial Externa dos Produtos Primários Brasileiros no
 
 ## 🔬 Experiência em Pesquisa
 
+### **Bolsista de Pós-Doutorado Júnior (PDJ/CNPq) – INCT IATS-CARE (out/2026–atual)**  
+Subprojeto sobre o impacto das mudanças climáticas no custo, para os sistemas de saúde e para as famílias, das doenças agravadas pela pobreza.  
+Instituição de execução: UFMG · Pesquisa sediada na UPE
+
 ### **Bolsista DTI-B/CNPq – INCT IATS-CARE (mai–ago/2026)**  
 Painel municipal mensal do Brasil (2015–2025) com registros de saúde, finanças públicas, saneamento e clima; mensuração do gasto público associado a arboviroses.
 
-### **Pesquisador Visitante – University of York, Department of Health Sciences (set/2025–fev/2026)**  
+### **Pesquisador Associado – University of York, Department of Health Sciences, Reino Unido (set/2025–fev/2026)**  
+Doutorado sanduíche CAPES/PDSE.  
 Consórcio CHORUS (University of Leeds e University of York), sobre sistemas urbanos de saúde em Bangladesh, Gana, Nepal e Nigéria.  
 Supervisora: Helen Elsey
 

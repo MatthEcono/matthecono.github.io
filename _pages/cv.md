@@ -21,7 +21,7 @@ Currently a **CNPq Junior Postdoctoral Fellow (PDJ)** at INCT IATS-CARE.
 Host institution: UFMG · Research based at UPE
 
 ### **PhD in Economics – UFPE (2022–2026)**  
-*Visiting period (CAPES/PDSE) at the University of York, Department of Health Sciences (Sep 2025–Feb 2026)*  
+*Visiting period (CAPES/PDSE) at the University of York, Department of Health Sciences, York, United Kingdom (Sep 2025–Feb 2026)*  
 **Thesis:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika: evidências em escala regional e intraurbana no Nordeste do Brasil* (Climate shocks and sanitation services in the incidence of dengue, chikungunya and Zika: evidence at regional and intra-urban scale in Northeast Brazil)  
 **Supervisors:** Tatiane Almeida de Menezes; Helen Elsey (York)  
 **Defended:** 16 September 2026
@@ -37,10 +37,15 @@ Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Sé
 
 ## 🔬 Research Experience
 
+### **Junior Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct 2026–present)**  
+Subproject on the impact of climate change on the costs of poverty-related diseases for health systems and households.  
+Host institution: UFMG · Research based at UPE
+
 ### **CNPq DTI-B Research Fellow – INCT IATS-CARE (May–Aug 2026)**  
 Monthly municipal panel for Brazil (2015–2025) linking health, public finance, sanitation and climate records; measurement of public spending associated with arboviruses.
 
-### **Visiting Researcher – University of York, Department of Health Sciences (Sep 2025–Feb 2026)**  
+### **Associate Researcher – University of York, Department of Health Sciences, United Kingdom (Sep 2025–Feb 2026)**  
+CAPES/PDSE doctoral visit.  
 CHORUS consortium (Universities of Leeds and York) on urban health systems in Bangladesh, Ghana, Nepal and Nigeria.  
 Supervisor: Helen Elsey
 
