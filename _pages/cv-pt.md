@@ -44,8 +44,7 @@ Instituição de execução: UFMG · Pesquisa sediada na UPE
 ### **Bolsista DTI-B/CNPq – INCT IATS-CARE (mai–ago/2026)**  
 Painel municipal mensal do Brasil (2015–2025) com registros de saúde, finanças públicas, saneamento e clima; mensuração do gasto público associado a arboviroses.
 
-### **Pesquisador Associado – University of York, Department of Health Sciences, Reino Unido (set/2025–fev/2026)**  
-Doutorado sanduíche CAPES/PDSE.  
+### **Pesquisador Visitante (Doutorado Sanduíche CAPES/PDSE) – University of York, Department of Health Sciences (set/2025–fev/2026)**  
 Consórcio CHORUS (University of Leeds e University of York), sobre sistemas urbanos de saúde em Bangladesh, Gana, Nepal e Nigéria.  
 Supervisora: Helen Elsey
 

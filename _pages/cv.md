@@ -44,8 +44,7 @@ Host institution: UFMG · Research based at UPE
 ### **CNPq DTI-B Research Fellow – INCT IATS-CARE (May–Aug 2026)**  
 Monthly municipal panel for Brazil (2015–2025) linking health, public finance, sanitation and climate records; measurement of public spending associated with arboviruses.
 
-### **Associate Researcher – University of York, Department of Health Sciences, United Kingdom (Sep 2025–Feb 2026)**  
-CAPES/PDSE doctoral visit.  
+### **Visiting Doctoral Researcher (CAPES/PDSE) – University of York, Department of Health Sciences (Sep 2025–Feb 2026)**  
 CHORUS consortium (Universities of Leeds and York) on urban health systems in Bangladesh, Ghana, Nepal and Nigeria.  
 Supervisor: Helen Elsey
 
