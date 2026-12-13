@@ -52,6 +52,20 @@ Supervisor: Janaina Alves
 
 ---
 
+## 🎓 Examination Committees
+
+### **PhD Thesis Committee – Graduate Program in Therapeutic Innovation (PPGIT/UFPE), December 2026**  
+Candidate: José Ferreira Tonéo Júnior  
+**Thesis:** *Assimetrias nas transferências do Fundo de Participação dos Municípios e mortalidade prematura por doenças socialmente determinadas no Brasil, 2018–2025*  
+Supervisor: Tatiane Almeida de Menezes
+
+### **Undergraduate Thesis Committee – BA in Economics (UFPE, Agreste Campus), December 2026**  
+Candidate: Thiago Paulino da Silva  
+**Thesis:** *Análise do mercado de trabalho em Tecnologia da Informação em Caruaru no contexto da interiorização do Porto Digital*  
+Supervisor: Denis Fernandes Alves
+
+---
+
 ## 🌐 Languages
 
 - **English:** Good reading, good comprehension, reasonable speaking and writing  
@@ -93,4 +107,4 @@ You can download my full CV here:
 
 ---
 
-*Last updated: December 2025*
+*Last updated: December 2026*
