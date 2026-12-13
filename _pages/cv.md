@@ -14,6 +14,9 @@ PhD in Economics from **UFPE (PIMES)**, with a doctoral exchange at the **Univer
 
 ## 🎓 Academic Background
 
+### **Postdoctoral Fellow (CNPq PDJ) – UPE (2026–present)**  
+INCT IATS CARE
+
 ### **PhD in Economics – UFPE (2022–2026)**  
 *Sandwich period at the University of York*  
 **Thesis:** *Choques climáticos e serviços de saneamento na incidência de dengue, chikungunya e zika* (Climate shocks and sanitation services in the incidence of dengue, chikungunya and Zika)  
