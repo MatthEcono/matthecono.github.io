@@ -86,6 +86,11 @@ Candidato: José Ferreira Tonéo Júnior
 **Tese:** *Assimetrias nas transferências do Fundo de Participação dos Municípios e mortalidade prematura por doenças socialmente determinadas no Brasil, 2018–2025*  
 Orientadora: Tatiane Almeida de Menezes
 
+### **Banca de Mestrado – Programa de Pós-Graduação em Inovação Terapêutica (PPGIT/UFPE), dezembro de 2026**  
+Candidata: Celina Albuquerque Barbosa Sibalde  
+**Dissertação:** *Análise dos fatores associados ao tempo médio de permanência hospitalar por pneumonia não especificada (CID J18) na Região Metropolitana do Recife*  
+Orientadora: Roberta de Moraes Rocha
+
 ### **Banca de Trabalho de Conclusão de Curso – Ciências Econômicas (UFPE, Campus Agreste), dezembro de 2026**  
 Candidato: Thiago Paulino da Silva  
 **Monografia:** *Análise do mercado de trabalho em Tecnologia da Informação em Caruaru no contexto da interiorização do Porto Digital*  
