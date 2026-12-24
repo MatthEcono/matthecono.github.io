@@ -15,9 +15,10 @@ My publications include an article in ***Health Policy and Planning*** (2026), a
 
 **Research Interests**  
 - Health Economics  
-- Public Policy Evaluation  
+- Climate and Infectious Diseases  
 - Spatial Econometrics  
-- Labor Economics  
+- Public Policy Evaluation  
+- Regional Economics  
 
 📍 **Currently based in:** Recife, Brazil  
 📩 **Contact:** mattheusr36@gmail.com  
@@ -32,7 +33,7 @@ Minha pesquisa examina como choques climáticos e o saneamento urbano afetam a d
 
 Entre as publicações está um artigo na ***Health Policy and Planning*** (2026), e os trabalhos mais recentes foram apresentados na **ANPEC** e no **World One Health Congress (WOHC 2026, Lisboa)**.
 
-📌 **Áreas de interesse:** Economia da Saúde | Avaliação de Políticas Públicas | Econometria Espacial | Mercado de Trabalho  
+📌 **Áreas de interesse:** Economia da Saúde | Clima e Doenças Infecciosas | Econometria Espacial | Avaliação de Políticas Públicas | Economia Regional  
 📍 **Atualmente em:** Recife, Brasil  
 📩 **Contato:** mattheusr36@gmail.com  
 

@@ -12,8 +12,9 @@ I am **Mattheus Rodrigues da Silva**, an economist with a **PhD in Economics fro
 My research focuses on:
 
 - Health Economics  
+- Climate and Infectious Diseases  
 - Spatial Econometrics  
 - Public Policy Evaluation  
-- Labor Economics  
+- Regional Economics  
 
 You can explore my **publications, teaching materials, research projects and CV** using the menu above.

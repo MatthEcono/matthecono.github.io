@@ -36,7 +36,7 @@ estimating impacts on absenteeism, job exit, and vulnerability.
 
 # Research Assistance
 
-### RCT Impact Evaluation – Fomento Rural  
+### RCT Impact Evaluation – Fomento Rural and Cisternas Segunda Água  
 **GAPPE–UFPE & Ministry of Social Development (Feb 2023–Apr 2024)**  
 
 Supervisors:  
@@ -45,7 +45,8 @@ Supervisors:
 - Breno Sampaio (UFPE)  
 - Dimitri Szerman (Amazon)  
 
-Role: research assistant in randomized controlled trial involving rural livelihoods,   
+Role: research assistant in the randomized controlled trial of the Fomento Rural and  
+Cisternas Segunda Água programs, involving rural livelihoods, water access for production,  
 targeting mechanisms, and economic vulnerability.
 
 ---
