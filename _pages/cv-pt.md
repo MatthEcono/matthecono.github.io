@@ -11,13 +11,13 @@ permalink: /cv-pt/
 Economista com pesquisa em **Economia da Saúde**, **Clima e Doenças Infecciosas**,  
 **Econometria Espacial** e **Avaliação de Políticas Públicas**.  
 Doutor em Economia pela **UFPE (PIMES)**, com período sanduíche na **University of York**.  
-**Pesquisador de Pós-Doutorado no PIMES/UFPE** (PROFIX-CB, FACEPE/CNPq/CAPES) a partir de janeiro de 2027.
+Atualmente **Pesquisador de Pós-Doutorado no PIMES/UFPE** (PROFIX-CB, FACEPE/CNPq/CAPES).
 
 ---
 
 ## 🎓 Formação Acadêmica
 
-### **Pesquisador de Pós-Doutorado (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (a partir de jan/2027)**  
+### **Pesquisador de Pós-Doutorado (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (jan/2027–atual)**  
 
 ### **Pós-Doutorado (PDJ/CNPq) – INCT IATS-CARE (out–dez/2026)**  
 Instituição de execução: UFMG · Pesquisa sediada na UPE
@@ -39,7 +39,7 @@ Monografia: *Inserção Comercial Externa dos Produtos Primários Brasileiros no
 
 ## 🔬 Experiência em Pesquisa
 
-### **Pesquisador de Pós-Doutorado (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (a partir de jan/2027)**  
+### **Pesquisador de Pós-Doutorado (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (jan/2027–atual)**  
 Coordenador do projeto *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde*.
 
 ### **Bolsista de Pós-Doutorado Júnior (PDJ/CNPq) – INCT IATS-CARE (out–dez/2026)**  

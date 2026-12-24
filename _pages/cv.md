@@ -11,13 +11,13 @@ permalink: /cv/
 Economist working on **Health Economics**, **Climate and Infectious Diseases**,  
 **Spatial Econometrics** and **Public Policy Evaluation**.  
 PhD in Economics from **UFPE (PIMES)**, with a visiting period at the **University of York**.  
-**Postdoctoral Researcher at PIMES/UFPE** (PROFIX-CB, FACEPE/CNPq/CAPES) from January 2027.
+Currently a **Postdoctoral Researcher at PIMES/UFPE** (PROFIX-CB, FACEPE/CNPq/CAPES).
 
 ---
 
 ## 🎓 Academic Background
 
-### **Postdoctoral Researcher (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (from Jan 2027)**  
+### **Postdoctoral Researcher (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (Jan 2027–present)**  
 
 ### **Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct–Dec 2026)**  
 Host institution: UFMG · Research based at UPE
@@ -39,7 +39,7 @@ Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Sé
 
 ## 🔬 Research Experience
 
-### **Postdoctoral Researcher (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (from Jan 2027)**  
+### **Postdoctoral Researcher (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (Jan 2027–present)**  
 Coordinator of the project *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde* (Climate shocks, arbovirus morbidity and mortality, and public costs in Pernambuco: mechanisms, measurement and instruments for health management).
 
 ### **Junior Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct–Dec 2026)**  
