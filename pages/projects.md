@@ -6,6 +6,13 @@ permalink: /projects/
 
 # Research Projects
 
+## PROFIX-CB — Climate shocks, arboviruses and public costs in Pernambuco
+**FACEPE · CNPq · CAPES (from 2027)**  
+Project coordinator, based at PIMES/UFPE. *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde*  
+(Climate shocks, arbovirus morbidity and mortality, and public costs in Pernambuco: mechanisms, measurement and instruments for health management).
+
+---
+
 ## INCT IATS-CARE — Institute for Assessment and Translation in Health
 **CNPq · INCT (2026–present)**  
 National Institute of Science and Technology on assessment and knowledge translation for  chronic and neglected diseases. 

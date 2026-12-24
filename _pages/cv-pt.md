@@ -11,13 +11,15 @@ permalink: /cv-pt/
 Economista com pesquisa em **Economia da Saúde**, **Clima e Doenças Infecciosas**,  
 **Econometria Espacial** e **Avaliação de Políticas Públicas**.  
 Doutor em Economia pela **UFPE (PIMES)**, com período sanduíche na **University of York**.  
-Atualmente **bolsista de Pós-Doutorado Júnior (PDJ) do CNPq** no INCT IATS-CARE.
+**Pesquisador de Pós-Doutorado no PIMES/UFPE** (PROFIX-CB, FACEPE/CNPq/CAPES) a partir de janeiro de 2027.
 
 ---
 
 ## 🎓 Formação Acadêmica
 
-### **Pós-Doutorado (PDJ/CNPq) – INCT IATS-CARE (out/2026–atual)**  
+### **Pesquisador de Pós-Doutorado (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (a partir de jan/2027)**  
+
+### **Pós-Doutorado (PDJ/CNPq) – INCT IATS-CARE (out–dez/2026)**  
 Instituição de execução: UFMG · Pesquisa sediada na UPE
 
 ### **Doutorado em Economia – UFPE (2022–2026)**  
@@ -37,7 +39,10 @@ Monografia: *Inserção Comercial Externa dos Produtos Primários Brasileiros no
 
 ## 🔬 Experiência em Pesquisa
 
-### **Bolsista de Pós-Doutorado Júnior (PDJ/CNPq) – INCT IATS-CARE (out/2026–atual)**  
+### **Pesquisador de Pós-Doutorado (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (a partir de jan/2027)**  
+Coordenador do projeto *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde*.
+
+### **Bolsista de Pós-Doutorado Júnior (PDJ/CNPq) – INCT IATS-CARE (out–dez/2026)**  
 Subprojeto sobre o impacto das mudanças climáticas no custo, para os sistemas de saúde e para as famílias, das doenças agravadas pela pobreza.  
 Instituição de execução: UFMG · Pesquisa sediada na UPE
 
@@ -128,11 +133,12 @@ Lista completa na página [Research](/research/).
 
 ## 🔍 Áreas de Pesquisa
 
-- Economia da Saúde  
 - Clima e Doenças Infecciosas  
+- Economia da Saúde  
 - Econometria Espacial  
 - Avaliação de Políticas Públicas  
 - Economia Regional  
+- Economia do Trabalho  
 
 ---
 

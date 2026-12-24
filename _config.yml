@@ -17,9 +17,9 @@ repository: "Matthecono/matthecono.github.io"
 author:
   avatar           : "profile.png"
   name             : "Mattheus Rodrigues da Silva"
-  bio              : "PhD in Economics (UFPE) and CNPq Junior Postdoctoral (PDJ) fellow. Research in Health Economics, Spatial Econometrics, Climate and Infectious Diseases."
+  bio              : "PhD in Economics (UFPE) and postdoctoral researcher at PIMES/UFPE (PROFIX-CB). Research in Climate and Infectious Diseases, Health Economics, Spatial Econometrics."
   location         : "Recife, Brazil"
-  employer         : "INCT IATS-CARE (UFMG/UPE)"
+  employer         : "PIMES/UFPE"
   email            : "mattheusr36@gmail.com"
 
   # Academic websites

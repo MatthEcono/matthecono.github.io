@@ -11,13 +11,15 @@ permalink: /cv/
 Economist working on **Health Economics**, **Climate and Infectious Diseases**,  
 **Spatial Econometrics** and **Public Policy Evaluation**.  
 PhD in Economics from **UFPE (PIMES)**, with a visiting period at the **University of York**.  
-Currently a **CNPq Junior Postdoctoral Fellow (PDJ)** at INCT IATS-CARE.
+**Postdoctoral Researcher at PIMES/UFPE** (PROFIX-CB, FACEPE/CNPq/CAPES) from January 2027.
 
 ---
 
 ## 🎓 Academic Background
 
-### **Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct 2026–present)**  
+### **Postdoctoral Researcher (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (from Jan 2027)**  
+
+### **Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct–Dec 2026)**  
 Host institution: UFMG · Research based at UPE
 
 ### **PhD in Economics – UFPE (2022–2026)**  
@@ -37,7 +39,10 @@ Thesis: *Inserção Comercial Externa dos Produtos Primários Brasileiros no Sé
 
 ## 🔬 Research Experience
 
-### **Junior Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct 2026–present)**  
+### **Postdoctoral Researcher (PROFIX-CB, FACEPE/CNPq/CAPES) – PIMES/UFPE (from Jan 2027)**  
+Coordinator of the project *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde* (Climate shocks, arbovirus morbidity and mortality, and public costs in Pernambuco: mechanisms, measurement and instruments for health management).
+
+### **Junior Postdoctoral Fellow (CNPq PDJ) – INCT IATS-CARE (Oct–Dec 2026)**  
 Subproject on the impact of climate change on the costs of poverty-related diseases for health systems and households.  
 Host institution: UFMG · Research based at UPE
 
@@ -128,11 +133,12 @@ Full list on the [Research](/research/) page.
 
 ## 🔍 Research Areas
 
-- Health Economics  
 - Climate and Infectious Diseases  
+- Health Economics  
 - Spatial Econometrics  
 - Public Policy Evaluation  
 - Regional Economics  
+- Labor Economics  
 
 ---
 

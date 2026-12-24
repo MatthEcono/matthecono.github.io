@@ -7,14 +7,15 @@ permalink: /
 
 Welcome!  
 
-I am **Mattheus Rodrigues da Silva**, an economist with a **PhD in Economics from the Federal University of Pernambuco (UFPE)** and a **CNPq Junior Postdoctoral (PDJ) fellow**.
+I am **Mattheus Rodrigues da Silva**, an economist with a **PhD in Economics from the Federal University of Pernambuco (UFPE)** and a **postdoctoral researcher at PIMES/UFPE** under the PROFIX-CB program (FACEPE/CNPq/CAPES).
 
 My research focuses on:
 
-- Health Economics  
 - Climate and Infectious Diseases  
+- Health Economics  
 - Spatial Econometrics  
 - Public Policy Evaluation  
 - Regional Economics  
+- Labor Economics  
 
-You can explore my **publications, teaching materials, research projects and CV** using the menu above.
+You can explore my **publications, research projects and CV** using the menu above.
