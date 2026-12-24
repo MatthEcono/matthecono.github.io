@@ -7,7 +7,7 @@ author_profile: true
 
 ## About me
 
-I am an economist and a **postdoctoral researcher at PIMES/UFPE** under the PROFIX-CB program (FACEPE/CNPq/CAPES), after a CNPq junior postdoctoral fellowship (PDJ) at INCT IATS-CARE. My **PhD in Economics** is from the **Federal University of Pernambuco (PIMES/UFPE)**, defended in September 2026, and included a six-month visiting period at the **University of York**. Before that, I completed a Master’s degree in Economics at the **Federal University of Rio Grande do Norte (UFRN)** and a Bachelor’s degree in Economics at the **Federal University of Campina Grande (UFCG)**.
+I am an economist and a **postdoctoral research fellow at PIMES/UFPE** under the PROFIX-CB program (FACEPE/CNPq/CAPES), after a CNPq junior postdoctoral fellowship (PDJ) at INCT IATS-CARE. My **PhD in Economics** is from the **Federal University of Pernambuco (PIMES/UFPE)**, defended in September 2026, and included a six-month visiting period at the **University of York**. Before that, I completed a Master’s degree in Economics at the **Federal University of Rio Grande do Norte (UFRN)** and a Bachelor’s degree in Economics at the **Federal University of Campina Grande (UFCG)**.
 
 My research examines how climate shocks and urban sanitation affect dengue, chikungunya and Zika, and how much public spending these diseases require. The work combines **georeferenced administrative microdata, causal inference and spatial econometrics**, and builds on earlier experience with the impact evaluation of social programs. In teaching, I have served as a **teaching assistant in Econometrics and in Regional Economics**.
 

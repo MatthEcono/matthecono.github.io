@@ -7,7 +7,7 @@ permalink: /
 
 Welcome!  
 
-I am **Mattheus Rodrigues da Silva**, an economist with a **PhD in Economics from the Federal University of Pernambuco (UFPE)** and a **postdoctoral researcher at PIMES/UFPE** under the PROFIX-CB program (FACEPE/CNPq/CAPES).
+I am **Mattheus Rodrigues da Silva**, an economist with a **PhD in Economics from the Federal University of Pernambuco (UFPE)** and a **postdoctoral research fellow at PIMES/UFPE** under the PROFIX-CB program (FACEPE/CNPq/CAPES).
 
 My research focuses on:
 

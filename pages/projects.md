@@ -6,10 +6,10 @@ permalink: /projects/
 
 # Research Projects
 
-## PROFIX-CB — Climate shocks, arboviruses and public costs in Pernambuco
+## PROFIX-CB — Climate shocks, arboviruses and public spending in Pernambuco
 **FACEPE · CNPq · CAPES (2027–present)**  
-Project coordinator, based at PIMES/UFPE. *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde*  
-(Climate shocks, arbovirus morbidity and mortality, and public costs in Pernambuco: mechanisms, measurement and instruments for health management).
+Principal Investigator, based at PIMES/UFPE. *Choques climáticos, morbimortalidade por arboviroses e custo público em Pernambuco: mecanismos, mensuração e instrumentos para a gestão em saúde*  
+(Climate shocks, arbovirus morbidity and mortality, and public spending in Pernambuco: mechanisms, measurement and instruments for health management).
 
 ---
 
