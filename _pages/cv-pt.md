@@ -101,6 +101,11 @@ Candidato: Thiago Paulino da Silva
 **Monografia:** *Análise do mercado de trabalho em Tecnologia da Informação em Caruaru no contexto da interiorização do Porto Digital*  
 Orientador: Denis Fernandes Alves
 
+### **Banca de Trabalho de Conclusão de Curso e Coorientação – Ciências Econômicas (UFAL), 2023**  
+Candidata: Isaura de Farias Melo  
+**Monografia:** *Análise da eficiência dos gastos em saúde dos municípios de Alagoas na redução da mortalidade infantil: uma abordagem utilizando a Análise Envoltória de Dados*  
+Atuação: coorientador e membro da banca
+
 ---
 
 ## 📝 Publicações e Congressos

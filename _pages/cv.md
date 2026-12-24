@@ -101,6 +101,11 @@ Candidate: Thiago Paulino da Silva
 **Thesis:** *Análise do mercado de trabalho em Tecnologia da Informação em Caruaru no contexto da interiorização do Porto Digital*  
 Supervisor: Denis Fernandes Alves
 
+### **Undergraduate Thesis Committee and Co-supervision – BA in Economics (UFAL), 2023**  
+Candidate: Isaura de Farias Melo  
+**Thesis:** *Análise da eficiência dos gastos em saúde dos municípios de Alagoas na redução da mortalidade infantil: uma abordagem utilizando a Análise Envoltória de Dados*  
+Role: co-supervisor and committee member
+
 ---
 
 ## 📝 Publications and Conferences
